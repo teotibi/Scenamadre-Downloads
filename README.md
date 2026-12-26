@@ -1,5 +1,9 @@
 # SCENAMADRE
 
+![Logo SCENAMADRE](logo.png)
+
+Ideato e realizzato da Matteo Tibiletti.
+
 Videoscrittura per sceneggiatori, copioni teatrali, racconti e romanzi: scene, azioni, personaggi, parentetiche, dialoghi e transizioni in pagina A4 con font Courier. Completamento automatico dei personaggi, copertina, pagine Personaggi e Sinossi, scene come post-it trascinabili, timeline della durata, statistiche, esportazione in PDF / Fountain / Final Draft, salvataggio automatico con password opzionale e sincronizzazione con Google Drive tramite AnyDrive.
 
 ## Scarica la versione 0.1.0
