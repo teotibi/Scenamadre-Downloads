@@ -1,20 +1,22 @@
-# SCRIPTOR
+# SCENAMADRE
 
 Videoscrittura per sceneggiatori, copioni teatrali, racconti e romanzi: scene, azioni, personaggi, parentetiche, dialoghi e transizioni in pagina A4 con font Courier. Completamento automatico dei personaggi, copertina, pagine Personaggi e Sinossi, scene come post-it trascinabili, timeline della durata, statistiche, esportazione in PDF / Fountain / Final Draft, salvataggio automatico con password opzionale e sincronizzazione con Google Drive tramite AnyDrive.
 
 ## Scarica la versione 0.1.0
 
+La versione 0.1.0 è stata distribuita con il precedente nome Scriptor. I pacchetti originali restano disponibili.
+
 | Sistema | File |
 |---|---|
-| macOS | [SCRIPTOR-0.1.0-mac.zip](https://github.com/teotibi/Scriptor-Downloads/releases/download/v0.1.0/SCRIPTOR-0.1.0-mac.zip) |
-| Windows | [SCRIPTOR-0.1.0-windows.zip](https://github.com/teotibi/Scriptor-Downloads/releases/download/v0.1.0/SCRIPTOR-0.1.0-windows.zip) |
-| Linux | [SCRIPTOR-0.1.0-linux-x86_64.tar.gz](https://github.com/teotibi/Scriptor-Downloads/releases/download/v0.1.0/SCRIPTOR-0.1.0-linux-x86_64.tar.gz) |
+| macOS | [SCRIPTOR-0.1.0-mac.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.1.0/SCRIPTOR-0.1.0-mac.zip) |
+| Windows | [SCRIPTOR-0.1.0-windows.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.1.0/SCRIPTOR-0.1.0-windows.zip) |
+| Linux | [SCRIPTOR-0.1.0-linux-x86_64.tar.gz](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.1.0/SCRIPTOR-0.1.0-linux-x86_64.tar.gz) |
 
 Pagina di download: https://teotibi.github.io/Scriptor-Downloads/
 
 ## Novità
 
-# Novità di SCRIPTOR
+# Novità di SCENAMADRE
 
 ## 0.1.0
 - Editor da sceneggiatura: scena, azione, personaggio, parentetica, dialogo, transizione.

@@ -1,4 +1,4 @@
-# Novità di SCRIPTOR
+# Novità di SCENAMADRE
 
 ## 0.1.0
 - Editor da sceneggiatura: scena, azione, personaggio, parentetica, dialogo, transizione.
