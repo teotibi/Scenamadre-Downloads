@@ -1,5 +1,27 @@
 # Novità di SCENAMADRE
 
+## 0.2.4
+- Il software si chiama SCENAMADRE (stesso logo).
+- Schermata di benvenuto con ultimi file aperti; barra dei menu (File, Modifica, Vai) e scorciatoie da tastiera personalizzabili.
+- Anteprima A4 di copertina, pagine extra e sceneggiatura; pagina Personaggi come tabella; esportazione in PDF, Fountain e Final Draft.
+- Scene: post-it trascinabili, sezioni della struttura in 3 atti (atti, plot point, mid point, climax) e avvisi di struttura sulla timeline della durata.
+- Blocco Parentesi con parentesi automatiche e cursore al loro interno.
+- Layout scuro, chiaro o automatico (scuro dopo le 18); annulla/ripeti; modifica ed eliminazione dei personaggi; intervallo di salvataggio impostabile.
+- Gestione dei legami tra personaggi, con tipologie, note e report dedicato.
+- Nuovo assistente AI integrato: chat con il modello compatibile configurato e contesto del copione.
+- Rilevamento dei modelli AI locali e comandi di avvio e arresto.
+- Strumenti di controllo ortografico e correzione del testo.
+- Sezione Report per analisi di scene, personaggi e gruppi.
+- Supporto all'inserimento delle lettere accentate nell'editor.
+
+## 0.2.0
+- Il software si chiama SCENAMADRE (stesso logo).
+- Schermata di benvenuto con ultimi file aperti; barra dei menu (File, Modifica, Vai) e scorciatoie da tastiera personalizzabili.
+- Anteprima A4 di copertina, pagine extra e sceneggiatura; pagina Personaggi come tabella; esportazione in PDF, Fountain e Final Draft.
+- Scene: post-it trascinabili, sezioni della struttura in 3 atti (atti, plot point, mid point, climax) e avvisi di struttura sulla timeline della durata.
+- Blocco Parentesi con parentesi automatiche e cursore al loro interno.
+- Layout scuro, chiaro o automatico (scuro dopo le 18); annulla/ripeti; modifica ed eliminazione dei personaggi; intervallo di salvataggio impostabile.
+
 ## 0.1.0
 - Editor da sceneggiatura: scena, azione, personaggio, parentetica, dialogo, transizione.
 - Completamento automatico di nomi, scene e transizioni; numeri di pagina.
