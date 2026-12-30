@@ -1,5 +1,15 @@
 # Novità di SCENAMADRE
 
+## 0.3.0
+- Nuova schermata iniziale: tre pulsanti per Sceneggiatura, Copione teatrale e Racconto / Romanzo, e un menu a tendina con gli ultimi cinque file aperti.
+- Nuovi documenti con nome automatico progressivo: sceneggiatura01, teatro01, romanzo01.
+- Copione teatrale: formato teatrale italiano (A4, Times New Roman 12, margini 3 / 2,5 cm, atti e scene centrati, nome del personaggio e battuta sulla stessa riga con rientro sporgente, didascalie in corsivo, numeri di pagina in basso a destra) e Modern Play Format (Courier New 12, margini 3,81 / 2,54 cm).
+- Racconto / Romanzo: A4, Times New Roman 12, margini 2,5 cm, interlinea 1,5 o 2, rientro di 0,7 cm, capitoli su pagina nuova, stacchi narrativi e statistiche per capitolo.
+- Pagine extra: pagina Scenografia con una foto del palco o dell'ambiente (JPEG o PNG), con didascalia, in anteprima e nel PDF.
+- Salvataggio: accanto al file del progetto, e nella cartella sincronizzata da AnyDrive, vengono scritti ogni volta anche un documento Word (.docx, apribile da Word, Pages, Google Docs, LibreOffice) e un PDF che sovrascrive il precedente (non con la password attiva).
+- Sceneggiatura: pulsante "Formato editoriale" (e "Torna al formato sceneggiatura") che impagina tutto a sinistra, con NOME: battuta, didascalie in corsivo e scene centrate, in anteprima, PDF e conteggio pagine.
+- Il tipo di documento è salvato nel file; i file esistenti restano sceneggiature, invariati.
+
 ## 0.2.4
 - Il software si chiama SCENAMADRE (stesso logo).
 - Schermata di benvenuto con ultimi file aperti; barra dei menu (File, Modifica, Vai) e scorciatoie da tastiera personalizzabili.
