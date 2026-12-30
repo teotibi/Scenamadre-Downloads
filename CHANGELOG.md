@@ -8,6 +8,8 @@
 - Pagine extra: pagina Scenografia con una foto del palco o dell'ambiente (JPEG o PNG), con didascalia, in anteprima e nel PDF.
 - Salvataggio: accanto al file del progetto, e nella cartella sincronizzata da AnyDrive, vengono scritti ogni volta anche un documento Word (.docx, apribile da Word, Pages, Google Docs, LibreOffice) e un PDF che sovrascrive il precedente (non con la password attiva).
 - Sceneggiatura: pulsante "Formato editoriale" (e "Torna al formato sceneggiatura") che impagina tutto a sinistra, con NOME: battuta, didascalie in corsivo e scene centrate, in anteprima, PDF e conteggio pagine.
+- Nuovo formato di salvataggio .smd: dentro e' un normale testo Fountain (si legge e si importa in altri programmi di sceneggiatura, anche rinominandolo in .fountain) con in coda tutti i dati di SCENAMADRE. I vecchi file .script.json e .script.enc si aprono ancora e, al primo salvataggio, passano al nuovo formato.
+- I file .smd si aprono con SCENAMADRE con un doppio clic (anche ad app chiusa); File > Apri con... propone Final Draft, Story Architect, Highland, Fade In, Beat e Scrivener se installati.
 - Il tipo di documento è salvato nel file; i file esistenti restano sceneggiature, invariati.
 
 ## 0.2.4

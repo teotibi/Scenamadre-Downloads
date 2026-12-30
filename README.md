@@ -4,16 +4,17 @@
 
 Ideato e realizzato da Matteo Tibiletti.
 
-Videoscrittura per sceneggiature, copioni teatrali, racconti e romanzi.
+Videoscrittura per sceneggiatori, copioni teatrali, racconti e romanzi: scene, azioni, personaggi, parentetiche, dialoghi e transizioni in pagina A4 con font Courier. Completamento automatico dei personaggi, copertina, pagine Personaggi e Sinossi, scene come post-it trascinabili, timeline della durata, statistiche, esportazione in PDF / Fountain / Final Draft, salvataggio automatico con password opzionale e sincronizzazione con Google Drive tramite AnyDrive.
 
-## Versione 0.3.0
+## Scarica la versione 0.3.0
 
-- macOS (universale): [SCENAMADRE-0.3.0-mac.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-mac.zip)
-- Windows x64: [SCENAMADRE-0.3.0-windows.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-windows.zip)
-- Linux x86_64: [SCENAMADRE-0.3.0-linux-x86_64.tar.gz](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-linux-x86_64.tar.gz)
-- [SHA256SUMS.txt](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SHA256SUMS.txt)
+| Sistema | File |
+|---|---|
+| macOS (Intel + Apple Silicon) | [SCENAMADRE-0.3.0-mac.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-mac.zip) |
+| Windows | [SCENAMADRE-0.3.0-windows.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-windows.zip) |
+| Linux | [SCENAMADRE-0.3.0-linux-x86_64.tar.gz](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-linux-x86_64.tar.gz) |
 
-[Pagina download](https://teotibi.github.io/Scenamadre-Downloads/)
+Pagina di download: https://teotibi.github.io/Scenamadre-Downloads/
 
 ## Novità
 
@@ -27,6 +28,8 @@ Videoscrittura per sceneggiature, copioni teatrali, racconti e romanzi.
 - Pagine extra: pagina Scenografia con una foto del palco o dell'ambiente (JPEG o PNG), con didascalia, in anteprima e nel PDF.
 - Salvataggio: accanto al file del progetto, e nella cartella sincronizzata da AnyDrive, vengono scritti ogni volta anche un documento Word (.docx, apribile da Word, Pages, Google Docs, LibreOffice) e un PDF che sovrascrive il precedente (non con la password attiva).
 - Sceneggiatura: pulsante "Formato editoriale" (e "Torna al formato sceneggiatura") che impagina tutto a sinistra, con NOME: battuta, didascalie in corsivo e scene centrate, in anteprima, PDF e conteggio pagine.
+- Nuovo formato di salvataggio .smd: dentro e' un normale testo Fountain (si legge e si importa in altri programmi di sceneggiatura, anche rinominandolo in .fountain) con in coda tutti i dati di SCENAMADRE. I vecchi file .script.json e .script.enc si aprono ancora e, al primo salvataggio, passano al nuovo formato.
+- I file .smd si aprono con SCENAMADRE con un doppio clic (anche ad app chiusa); File > Apri con... propone Final Draft, Story Architect, Highland, Fade In, Beat e Scrivener se installati.
 - Il tipo di documento è salvato nel file; i file esistenti restano sceneggiature, invariati.
 
 ## 0.2.4
