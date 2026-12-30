@@ -18,14 +18,18 @@ a{color:#9fb0ff}.card{background:#212433;border-radius:12px;padding:6px 20px 14p
 <a class="b" href="https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-windows.zip">Windows</a>
 <a class="b" href="https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-linux-x86_64.tar.gz">Linux</a>
 </p>
-<p class="downloads-count" aria-live="polite"><strong id="download-count">…</strong><span>download totali</span><small id="download-count-status">Caricamento…</small></p>
+<p class="downloads-count" aria-live="polite"><strong id="download-count">…</strong><span>download dal 30/12/2026</span><small id="download-count-status">Caricamento…</small></p>
+<p class="sub" id="download-os" aria-live="polite"></p>
 <script>
 (async () => {
   const count = document.getElementById('download-count');
   const status = document.getElementById('download-count-status');
   const statsUrl = 'https://api.github.com/repos/teotibi/Scenamadre-Downloads/releases';
   const installer = /^(?:SCENAMADRE|SCRIPTOR)-.+-(?:mac(?:-universal|-arm64|-x86_64)?\.zip|windows(?:-x86_64)?\.zip|linux(?:-x86_64|-arm64)?\.tar\.gz)$/i;
-  let total = 0;
+  // Base per singolo asset GitHub al 30/12/2026, esclusi i download precedenti.
+  const baseline = {"971532348":2,"971532340":2,"971532349":2,"948281805":1,"948281820":2,"948281818":1,"946368046":2,"946368045":4,"946368041":4};
+  const totals = {mac: 0, windows: 0, linux: 0};
+  const os = document.getElementById("download-os");
   try {
     for (let page = 1; ; page++) {
       const response = await fetch(statsUrl + '?per_page=100&page=' + page, {headers: {'Accept': 'application/vnd.github+json'}});
@@ -37,16 +41,20 @@ a{color:#9fb0ff}.card{background:#212433;border-radius:12px;padding:6px 20px 14p
         for (const asset of release.assets || []) {
           if (installer.test(asset.name)) {
             if (!Number.isSafeInteger(asset.download_count) || asset.download_count < 0) throw new Error('Conteggio non valido');
-            total += asset.download_count;
+            const platform = /-mac(?:-universal|-arm64|-x86_64)?\.zip$/i.test(asset.name) ? 'mac' : /-windows(?:-x86_64)?\.zip$/i.test(asset.name) ? 'windows' : 'linux';
+            totals[platform] += Math.max(0, asset.download_count - (baseline[asset.id] || 0));
           }
         }
       }
       if (releases.length < 100) break;
     }
-    count.textContent = total.toLocaleString('it-IT');
-    status.textContent = 'Tutte le versioni · dati GitHub';
+    const fmt = n => n.toLocaleString('it-IT');
+    count.textContent = fmt(totals.mac + totals.windows + totals.linux);
+    os.textContent = 'macOS: ' + fmt(totals.mac) + ' · Windows: ' + fmt(totals.windows) + ' · Linux: ' + fmt(totals.linux);
+    status.textContent = 'Dati GitHub';
   } catch (error) {
     count.textContent = '—';
+    os.textContent = '';
     status.textContent = 'Conteggio temporaneamente non disponibile';
   }
 })();
