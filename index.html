@@ -7,6 +7,7 @@ a.b{display:inline-block;background:#7c8cff;color:#fff;padding:12px 20px;border-
 a{color:#9fb0ff}.card{background:#212433;border-radius:12px;padding:6px 20px 14px}
 
 .brand{display:flex;align-items:center;gap:22px;margin-bottom:16px}.brand img{width:108px;height:108px;object-fit:contain;flex:0 0 auto}.brand h1{margin:0}.brand .credit{margin:4px 0;color:#d9dce7;font-size:15px}@media(max-width:480px){.brand{gap:12px}.brand img{width:76px;height:76px}.brand h1{font-size:30px}}
+.downloads-count{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:12px 0 0;color:#d9dce7}.downloads-count strong{font-size:24px;color:#aab8ff;font-variant-numeric:tabular-nums}.downloads-count small{color:#9aa0b4}
 </style>
 <div class="brand" id="scenamadre-brand"><img src="logo.png" width="108" height="108" alt="Logo SCENAMADRE"><div><h1>SCENAMADRE</h1><p class="credit">Ideato e realizzato da Matteo Tibiletti</p></div></div>
 <p class="sub">Versione 0.3.0 - videoscrittura per sceneggiatori</p>
@@ -17,6 +18,39 @@ a{color:#9fb0ff}.card{background:#212433;border-radius:12px;padding:6px 20px 14p
 <a class="b" href="https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-windows.zip">Windows</a>
 <a class="b" href="https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-linux-x86_64.tar.gz">Linux</a>
 </p>
+<p class="downloads-count" aria-live="polite"><strong id="download-count">…</strong><span>download totali</span><small id="download-count-status">Caricamento…</small></p>
+<script>
+(async () => {
+  const count = document.getElementById('download-count');
+  const status = document.getElementById('download-count-status');
+  const statsUrl = 'https://api.github.com/repos/teotibi/Scenamadre-Downloads/releases';
+  const installer = /^(?:SCENAMADRE|SCRIPTOR)-.+-(?:mac(?:-universal|-arm64|-x86_64)?\.zip|windows(?:-x86_64)?\.zip|linux(?:-x86_64|-arm64)?\.tar\.gz)$/i;
+  let total = 0;
+  try {
+    for (let page = 1; ; page++) {
+      const response = await fetch(statsUrl + '?per_page=100&page=' + page, {headers: {'Accept': 'application/vnd.github+json'}});
+      if (!response.ok) throw new Error('Dati GitHub non disponibili');
+      const releases = await response.json();
+      if (!Array.isArray(releases)) throw new Error('Risposta GitHub non valida');
+      for (const release of releases) {
+        if (release.draft) continue;
+        for (const asset of release.assets || []) {
+          if (installer.test(asset.name)) {
+            if (!Number.isSafeInteger(asset.download_count) || asset.download_count < 0) throw new Error('Conteggio non valido');
+            total += asset.download_count;
+          }
+        }
+      }
+      if (releases.length < 100) break;
+    }
+    count.textContent = total.toLocaleString('it-IT');
+    status.textContent = 'Tutte le versioni · dati GitHub';
+  } catch (error) {
+    count.textContent = '—';
+    status.textContent = 'Conteggio temporaneamente non disponibile';
+  }
+})();
+</script>
 <h2>Cosa fa</h2>
 <ul>
 <li>Completamento automatico di personaggi, scene e transizioni; numeri di pagina.</li>
