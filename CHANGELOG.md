@@ -10,6 +10,8 @@
 - Sceneggiatura: pulsante "Formato editoriale" (e "Torna al formato sceneggiatura") che impagina tutto a sinistra, con NOME: battuta, didascalie in corsivo e scene centrate, in anteprima, PDF e conteggio pagine.
 - Nuovo formato di salvataggio .smd: dentro e' un normale testo Fountain (si legge e si importa in altri programmi di sceneggiatura, anche rinominandolo in .fountain) con in coda tutti i dati di SCENAMADRE. I vecchi file .script.json e .script.enc si aprono ancora e, al primo salvataggio, passano al nuovo formato.
 - I file .smd si aprono con SCENAMADRE con un doppio clic (anche ad app chiusa); File > Apri con... propone Final Draft, Story Architect, Highland, Fade In, Beat e Scrivener se installati.
+- Nuova scheda Trovarobato: spoglio del copione scena per scena, con oggetti di scena, costumi e scenografia fissa (divani, poltrone...) separati, elenco complessivo, voci escluse o aggiunte a mano, copia e salvataggio in .txt.
+- Dettato a voce dal vivo: pulsante Detta; il testo compare a ogni pausa mentre parli (Whisper sul Mac, tutto in locale). Parole guida a inizio frase (scena, interno, esterno, azione, personaggio, battuta, parentesi, transizione, atto, capitolo), "a capo" e punteggiatura detta a voce; il pulsante ? ne mostra l'elenco. L'intestazione di scena finisce da sola al giorno/notte/sera.
 - Il tipo di documento è salvato nel file; i file esistenti restano sceneggiature, invariati.
 
 ## 0.2.4
