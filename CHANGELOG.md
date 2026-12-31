@@ -1,5 +1,10 @@
 # Novità di SCENAMADRE
 
+## 0.3.1
+- Trovarobato: esportazione in CSV e in Excel (.xlsx con bordo nero su ogni cella), fondo bianco e scritte nere, lettura solo di titoli di scena, azioni e didascalie (non delle battute).
+- Dettato a voce: il testo compare mentre parli, a ogni pausa; il pulsante ? mostra le parole guida.
+- Ogni pubblicazione con Pubblica-SCENAMADRE ha un numero di versione piu' alto dell'ultima.
+
 ## 0.3.0
 - Nuova schermata iniziale: tre pulsanti per Sceneggiatura, Copione teatrale e Racconto / Romanzo, e un menu a tendina con gli ultimi cinque file aperti.
 - Nuovi documenti con nome automatico progressivo: sceneggiatura01, teatro01, romanzo01.

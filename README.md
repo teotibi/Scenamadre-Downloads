@@ -6,19 +6,24 @@ Ideato e realizzato da Matteo Tibiletti.
 
 Videoscrittura per sceneggiatori, copioni teatrali, racconti e romanzi: scene, azioni, personaggi, parentetiche, dialoghi e transizioni in pagina A4 con font Courier. Completamento automatico dei personaggi, copertina, pagine Personaggi e Sinossi, scene come post-it trascinabili, timeline della durata, statistiche, esportazione in PDF / Fountain / Final Draft, salvataggio automatico con password opzionale e sincronizzazione con Google Drive tramite AnyDrive.
 
-## Scarica la versione 0.3.0
+## Scarica la versione 0.3.1
 
 | Sistema | File |
 |---|---|
-| macOS (Intel + Apple Silicon) | [SCENAMADRE-0.3.0-mac.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-mac.zip) |
-| Windows | [SCENAMADRE-0.3.0-windows.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-windows.zip) |
-| Linux | [SCENAMADRE-0.3.0-linux-x86_64.tar.gz](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.0/SCENAMADRE-0.3.0-linux-x86_64.tar.gz) |
+| macOS (Intel + Apple Silicon) | [SCENAMADRE-0.3.1-mac.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.1/SCENAMADRE-0.3.1-mac.zip) |
+| Windows | [SCENAMADRE-0.3.1-windows.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.1/SCENAMADRE-0.3.1-windows.zip) |
+| Linux | [SCENAMADRE-0.3.1-linux-x86_64.tar.gz](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.1/SCENAMADRE-0.3.1-linux-x86_64.tar.gz) |
 
 Pagina di download: https://teotibi.github.io/Scenamadre-Downloads/
 
 ## Novità
 
 # Novità di SCENAMADRE
+
+## 0.3.1
+- Trovarobato: esportazione in CSV e in Excel (.xlsx con bordo nero su ogni cella), fondo bianco e scritte nere, lettura solo di titoli di scena, azioni e didascalie (non delle battute).
+- Dettato a voce: il testo compare mentre parli, a ogni pausa; il pulsante ? mostra le parole guida.
+- Ogni pubblicazione con Pubblica-SCENAMADRE ha un numero di versione piu' alto dell'ultima.
 
 ## 0.3.0
 - Nuova schermata iniziale: tre pulsanti per Sceneggiatura, Copione teatrale e Racconto / Romanzo, e un menu a tendina con gli ultimi cinque file aperti.
