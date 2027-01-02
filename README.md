@@ -6,19 +6,26 @@ Ideato e realizzato da Matteo Tibiletti.
 
 Videoscrittura per sceneggiatori, copioni teatrali, racconti e romanzi: scene, azioni, personaggi, parentetiche, dialoghi e transizioni in pagina A4 con font Courier. Completamento automatico dei personaggi, copertina, pagine Personaggi e Sinossi, scene come post-it trascinabili, timeline della durata, statistiche, esportazione in PDF / Fountain / Final Draft, salvataggio automatico con password opzionale e sincronizzazione con Google Drive tramite AnyDrive.
 
-## Scarica la versione 0.3.1
+## Scarica la versione 0.3.2
 
 | Sistema | File |
 |---|---|
-| macOS (Intel + Apple Silicon) | [SCENAMADRE-0.3.1-mac.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.1/SCENAMADRE-0.3.1-mac.zip) |
-| Windows | [SCENAMADRE-0.3.1-windows.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.1/SCENAMADRE-0.3.1-windows.zip) |
-| Linux | [SCENAMADRE-0.3.1-linux-x86_64.tar.gz](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.1/SCENAMADRE-0.3.1-linux-x86_64.tar.gz) |
+| macOS (Intel + Apple Silicon) | [SCENAMADRE-0.3.2-mac.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.2/SCENAMADRE-0.3.2-mac.zip) |
+| Windows | [SCENAMADRE-0.3.2-windows.zip](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.2/SCENAMADRE-0.3.2-windows.zip) |
+| Linux | [SCENAMADRE-0.3.2-linux-x86_64.tar.gz](https://github.com/teotibi/Scenamadre-Downloads/releases/download/v0.3.2/SCENAMADRE-0.3.2-linux-x86_64.tar.gz) |
 
 Pagina di download: https://teotibi.github.io/Scenamadre-Downloads/
 
 ## Novità
 
 # Novità di SCENAMADRE
+
+## 0.3.2
+- Pagine extra: copertina / locandina prima della pagina del titolo, con la spunta "Includi" (senza spunta non compare), adattata da sola alla pagina, a colori o in bianco e nero; in anteprima e nel PDF.
+- Scenografia, sinossi e note stanno nella stessa pagina (e proseguono nella pagina dopo se non ci stanno); niente pagina vuota se sinossi e note sono vuote.
+
+- Copertina: campi Telefono, Email e Sito web (più "Altri contatti" facoltativo), stampati sotto la data in anteprima, PDF, Word, Fountain e Final Draft.
+- I miei dati: autore ("di"), telefono, email e sito web si scrivono una volta (Impostazioni, oppure "Salva come i miei dati" nella Copertina) e compaiono da soli sulla copertina di ogni nuovo documento; restano modificabili in ogni documento. Chi installa il programma parte con i campi vuoti e inserisce i propri dati.
 
 ## 0.3.1
 - Trovarobato: esportazione in CSV e in Excel (.xlsx con bordo nero su ogni cella), fondo bianco e scritte nere, lettura solo di titoli di scena, azioni e didascalie (non delle battute).

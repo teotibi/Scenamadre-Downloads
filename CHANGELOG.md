@@ -1,5 +1,12 @@
 # Novità di SCENAMADRE
 
+## 0.3.2
+- Pagine extra: copertina / locandina prima della pagina del titolo, con la spunta "Includi" (senza spunta non compare), adattata da sola alla pagina, a colori o in bianco e nero; in anteprima e nel PDF.
+- Scenografia, sinossi e note stanno nella stessa pagina (e proseguono nella pagina dopo se non ci stanno); niente pagina vuota se sinossi e note sono vuote.
+
+- Copertina: campi Telefono, Email e Sito web (più "Altri contatti" facoltativo), stampati sotto la data in anteprima, PDF, Word, Fountain e Final Draft.
+- I miei dati: autore ("di"), telefono, email e sito web si scrivono una volta (Impostazioni, oppure "Salva come i miei dati" nella Copertina) e compaiono da soli sulla copertina di ogni nuovo documento; restano modificabili in ogni documento. Chi installa il programma parte con i campi vuoti e inserisce i propri dati.
+
 ## 0.3.1
 - Trovarobato: esportazione in CSV e in Excel (.xlsx con bordo nero su ogni cella), fondo bianco e scritte nere, lettura solo di titoli di scena, azioni e didascalie (non delle battute).
 - Dettato a voce: il testo compare mentre parli, a ogni pausa; il pulsante ? mostra le parole guida.
